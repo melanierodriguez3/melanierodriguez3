@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melanie Rodriguez | Cornell Dyson</title>
+<meta name="description" content="Melanie Rodriguez, Applied Economics &amp; Management student at Cornell Dyson, interested in markets, research and investment analysis.">
+<meta name="theme-color" content="#710B08">
+<style>
+:root{
+  --burgundy:#710B08; --red:#B51E23; --ivory:#F5EFE6; --ink:#2A1A17;
+  --display:"Avenir Next Condensed","HelveticaNeue-CondensedBlack","Roboto Condensed",sans-serif-condensed,"Bahnschrift Condensed","Arial Narrow","Liberation Sans Narrow",Impact,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --nav:56px;
+  --pad:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 8px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--ivory);color:var(--ink);font:17px/1.55 var(--body)}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+h1,h2,h3,.display{font-family:var(--display);font-weight:800;font-stretch:condensed;text-transform:uppercase;line-height:.95}
+
+.skip{position:absolute;left:8px;top:-80px;z-index:20;background:var(--ivory);color:var(--burgundy);padding:10px 14px}
+.skip:focus{top:8px}
+header{position:sticky;top:0;z-index:10;background:var(--burgundy);color:var(--ivory)}
+nav{height:var(--nav);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:none;font-size:22px;text-decoration:none}
+nav ul{list-style:none;display:flex;justify-content:space-between;width:100%}
+nav ul a{display:block;padding:12px 2px;font-size:14px;font-weight:600;text-decoration:none;border-bottom:2px solid transparent}
+nav ul a:hover{border-color:var(--ivory)}
+
+.hero{background:var(--red) radial-gradient(ellipse at 70% 30%,#C4282C 0,var(--red) 60%);color:var(--ivory);overflow:hidden}
+.hero .wrap{display:grid;grid-template-areas:"name" "photo" "intro";padding-top:28px;padding-bottom:40px}
+h1{grid-area:name;min-width:0;font-size:19vw;line-height:.9;position:relative;z-index:1}
+h1 span{display:block;width:max-content;white-space:nowrap}
+.photo{grid-area:photo;justify-self:center;position:relative;width:min(68%,280px);aspect-ratio:4/5;overflow:hidden;background:var(--ivory);margin:20px 14px 36px 0;box-shadow:14px 14px 0 var(--burgundy)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 20%}
+.placeholder{position:absolute;inset:0;display:grid;place-items:center;background:var(--burgundy);color:var(--ivory);font-size:96px}
+.intro{grid-area:intro;border-top:8px solid var(--ivory);padding-top:22px}
+.title{font-size:clamp(21px,2.4vw,28px);line-height:1.25;font-weight:600;max-width:24ch;text-wrap:balance}
+.btn{display:inline-block;margin-top:22px;padding:14px 26px;background:var(--ivory);color:var(--burgundy);font-weight:700;text-decoration:none;border:2px solid var(--ivory)}
+.btn:hover{background:transparent;color:var(--ivory)}
+
+section[id]{padding:64px 0;scroll-margin-top:0}
+section[id] + section[id] .wrap{border-top:3px solid var(--burgundy);padding-top:56px}
+section[id] + section[id]{padding-top:0}
+h2{color:var(--burgundy);font-size:clamp(48px,13vw,112px);margin-bottom:28px;overflow-wrap:anywhere}
+.about p{font-size:clamp(20px,2.3vw,27px);line-height:1.5;max-width:40ch}
+
+.job{padding:28px 0;border-top:1px solid rgba(113,11,8,.3)}
+.job:first-of-type{border-top:0;padding-top:0}
+h3{color:var(--burgundy);font-size:clamp(30px,4vw,42px)}
+.role{font-weight:700;margin-top:8px}
+.dates{color:var(--red);font-size:15px;font-weight:600}
+.job ul{margin-top:14px;padding-left:18px;max-width:62ch}
+.job li{margin-bottom:8px}
+.job li::marker{color:var(--red)}
+
+.school{background:var(--burgundy);color:var(--ivory);padding:clamp(24px,5vw,52px)}
+.school h3{color:var(--ivory);font-size:clamp(40px,7vw,76px)}
+.school p{margin-top:12px;max-width:52ch}
+.school .grad{margin-top:24px;font-size:clamp(28px,4vw,40px)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px}
+.skills h3{font-size:28px;margin-bottom:14px}
+.tags{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.tags li{display:flex;align-items:center;min-height:52px;padding:8px 12px;border:2px solid var(--burgundy);color:var(--burgundy);font-size:15px;font-weight:600;line-height:1.25}
+
+#contact{padding-bottom:0}
+#contact .lead{max-width:44ch;margin-bottom:24px}
+.links{list-style:none;padding-bottom:64px}
+.links a{display:inline-block;padding:8px 0;color:var(--red);font-size:clamp(20px,3.5vw,32px);font-weight:700;overflow-wrap:anywhere;text-underline-offset:5px}
+.links a:hover{color:var(--burgundy)}
+footer{background:var(--burgundy);color:var(--ivory);font-size:14px;padding:22px 0}
+
+@media (max-width:359px){nav.wrap{padding-left:12px;padding-right:12px}nav ul a{font-size:12.5px}}
+@media (min-width:760px){
+  :root{--nav:64px}
+  .brand{display:block}
+  nav ul{width:auto;gap:28px}
+  nav ul a{font-size:15px}
+  .hero .wrap{grid-template-columns:1.25fr 1fr;grid-template-areas:"name photo" "intro photo";column-gap:40px;padding-bottom:0;min-height:min(calc(100vh - var(--nav)),720px)}
+  h1{align-self:end;font-size:11vw;margin-bottom:32px}
+  .photo{align-self:center;justify-self:end;width:min(calc(100% - 20px),420px);margin:48px 20px 48px 0;box-shadow:20px 20px 0 var(--burgundy)}
+  .intro{align-self:start;padding-bottom:48px}
+  .job{display:grid;grid-template-columns:1fr 1.5fr;gap:40px}
+  .job ul{margin-top:2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{position:static}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand display" href="#top">Melanie Rodriguez</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1><span>Melanie</span> <span>Rodriguez</span></h1>
+      <div class="photo">
+        <div class="placeholder display" aria-hidden="true">MR</div>
+        <img src="./profile.jpg" alt="Headshot of Melanie Rodriguez" width="592" height="614" onerror="this.remove()">
+      </div>
+      <div class="intro">
+        <p class="title">Applied Economics &amp; Management Student at Cornell&nbsp;Dyson</p>
+        <a class="btn" href="./resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" class="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">About</h2>
+      <p>I study Applied Economics and Management at Cornell’s Dyson School, with a concentration in Business Analytics. I’ve modeled valuation scenarios for a pre-IPO company, written stock reports, and built real estate financial models. I’m very interested in financial markets, and I love the research and investment analysis behind a decision.</p>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <h2 id="experience-h">Experience</h2>
+
+      <article class="job">
+        <div>
+          <h3>AperioHub</h3>
+          <p class="role">Banking &amp; Finance Business Analyst</p>
+          <p class="dates"><time datetime="2026-06">June 2026</time> to <time datetime="2026-09">September 2026</time></p>
+        </div>
+        <ul>
+          <li>Built a 3-scenario model for a pre-IPO company, stress-testing assumptions and benchmarking value against public comps using multiples.</li>
+          <li>Ran sensitivity analysis on a simulated $15M position to test how valuation changes affected risk/return and the BUY/HOLD/PASS call.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Jasco Philanthropies</h3>
+          <p class="role">Investment and Management Services Intern</p>
+          <p class="dates"><time datetime="2026-03">March 2026</time> to <time datetime="2026-05">May 2026</time></p>
+        </div>
+        <ul>
+          <li>Researched public-market equities and industries, preparing stock reports and investment analyses in Excel and Google Sheets.</li>
+          <li>Evaluated venture capital and film pitch opportunities with intern teams and presented recommendations.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Project Destined</h3>
+          <p class="role">Real Estate Private Equity Intern</p>
+          <p class="dates"><time datetime="2025-10">October 2025</time> to <time datetime="2026-02">February 2026</time></p>
+        </div>
+        <ul>
+          <li>Built 4+ financial models analyzing cash flows, returns and portfolio risk to support decisions on 3 real estate projects.</li>
+          <li>Presented investment theses to senior executives, turning valuation insights into market-driven recommendations.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>MCuteDesignz</h3>
+          <p class="role">Manager and Founder, Etsy jewelry business</p>
+          <p class="dates"><time datetime="2018-08">August 2018</time> to <time datetime="2024-06">June 2024</time></p>
+        </div>
+        <ul>
+          <li>Generated over $20K in revenue by designing and producing 1,600+ custom jewelry pieces.</li>
+          <li>Earned 500+ five-star reviews by refining pricing and products from sales data and feedback, with a 98% on-time delivery rate.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="education" aria-labelledby="education-h">
+    <div class="wrap">
+      <h2 id="education-h">Education</h2>
+      <div class="school">
+        <h3>Cornell University</h3>
+        <p>The Charles H. Dyson School of Applied Economics and Management, SC Johnson College of Business</p>
+        <p><strong>Bachelor of Science in Applied Economics and Management</strong><br>Concentration in Business Analytics</p>
+        <p class="grad display">Expected May 2028</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 id="skills-h">Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Analysis</h3>
+          <ul class="tags">
+            <li>Financial modeling</li><li>Valuation multiples</li><li>Sensitivity analysis</li><li>Scenario modeling</li><li>Investment analysis</li><li>Company analysis</li><li>Equity research</li><li>Market research</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Tools and languages</h3>
+          <ul class="tags">
+            <li>Excel</li><li>PowerPoint</li><li>Word</li><li>Outlook</li><li>Google Sheets</li><li>Python (basic)</li><li>English (native)</li><li>Spanish (intermediate)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certificates</h3>
+          <ul class="tags">
+            <li>Financial and Valuation Modeling</li><li>Equities Markets</li><li>Fixed Income Markets</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Contact</h2>
+      <p class="lead">For opportunities or a conversation about markets, email me or connect on LinkedIn.</p>
+      <ul class="links">
+        <li><a href="mailto:mr2393@cornell.edu">mr2393@cornell.edu</a></li>
+        <li><a href="https://www.linkedin.com/in/melanierodriguez03" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Melanie Rodriguez, Cornell University</div></footer>
+
+<script>
+// Size the name to fill its column, since system condensed fonts differ in width by device.
+(function(){
+  var h = document.querySelector('h1'), lines = h.querySelectorAll('span');
+  function fit(){
+    h.style.fontSize = '100px';
+    var widest = Math.max(lines[0].offsetWidth, lines[1].offsetWidth);
+    h.style.fontSize = Math.min(200, Math.floor(100 * h.clientWidth / widest * 0.98)) + 'px';
+  }
+  fit();
+  addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>
